@@ -655,8 +655,8 @@ This document is made available under [CC0 1.0 Universal](https://creativecommon
 [BIP341]: https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
 [BIP342]: https://github.com/bitcoin/bips/blob/master/bip-0342.mediawiki
 [BIP363]: https://github.com/bitcoin/bips/blob/19e39029f73ff8a1b096ec67798d8d9675955406/bip-0363.md
-[BIP-Waystone]: https://github.com/BitcoinWaystone/bips/blob/bip-waystone/bip-waystone.md
-[BIP-Schnorr-secp521r1]: https://github.com/BitcoinWaystone/bips-secp521r1/blob/bips-secp521r1/bip-schnorr-secp521r1.md
+[BIP-Waystone]: https://github.com/BitcoinWaystone/bips/blob/2026-12-bip-waystone/bip-waystone.md
+[BIP-Schnorr-secp521r1]: https://github.com/BitcoinWaystone/bips/blob/bips-secp521r1/bip-schnorr-secp521r1.md
 [BHMS17]: https://eprint.iacr.org/2017/460
 [Bird-of-Prey]: https://eprint.iacr.org/2025/1844
 [CHECKSIGMUX]: https://github.com/pqc-workgroup/CHECKSIGMUX/blob/ae38afd094107eb123dd9c947f541d47a7c3be413029e9520d0975c62ff2df18/leaf-version-0xc2.mediawiki
