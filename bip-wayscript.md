@@ -446,7 +446,7 @@ This document is made available under [CC0 1.0 Universal](https://creativecommon
 
 [^sighash-default]: **Why is the hash type `0x00` (`SIGHASH_DEFAULT`) not allowed?**\
     [BIP341] and [BIP342] do not allow it as an explicit hash type byte either.
-    Without it, a signature over the whole transaction has one encoding, `0x01` (`SIGHASH_ALL`),
+    Without it, and with the hash type byte always present,[^explicit-hash-type] a signature over the whole transaction has one encoding, `0x01` (`SIGHASH_ALL`),
     and a wallet cannot be identified by choosing `0x00` over `0x01`.
 
 [^hybrid-keys]: **Why are hybrids key types rather than separate keys checked by the script?**\
