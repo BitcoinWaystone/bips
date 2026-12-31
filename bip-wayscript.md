@@ -375,6 +375,8 @@ This document is made available under [CC0 1.0 Universal](https://creativecommon
     and lets the value of *t* show its components.
     A later soft fork that assigns a bit to a new scheme can define only the combinations of the new scheme it needs,
     because the others remain unknown key types.
+    A soft fork can also give any unknown key type a meaning outside this convention,
+    such as a different combiner or component order.
 
 [^secp256k1]: **Why does the secp256k1 component use [BIP340] unchanged?**\
     With BIP340 keys and the BIP340 signing and verification algorithms unchanged,
