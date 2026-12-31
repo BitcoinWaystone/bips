@@ -178,7 +178,7 @@ in which "fail" means that script execution fails and terminates immediately.
         If *sig_body* is shorter than the sum of the fixed-size components' signature sizes,
         or longer than that sum when *t* has no SHRINCS component,
         fail.
-        Split *key_data* into component keys *pk<sub>1</sub>* ... *pk<sub>n</sub>* in component order,
+        Split *key_data* into component keys *pk<sub>1</sub>* ... *pk<sub>n</sub>* in component order,[^key-split]
         and split *sig_body* into component signatures *sig<sub>1</sub>* ... *sig<sub>n</sub>* in the same order,
         taking each fixed-size component's signature size and assigning the remainder of *sig_body* to the SHRINCS component if present.
       - Let *m<sub>1</sub>* = *m*,
@@ -437,6 +437,11 @@ This document is made available under [CC0 1.0 Universal](https://creativecommon
     When verified against a non-empty signature,
     a defined key type followed by *key_data* of the wrong length therefore fails,
     just as a 32-byte [BIP342] key that is not a valid x-coordinate fails.
+
+[^key-split]: **Why does splitting *key_data* need no length prefixes?**\
+    Every defined scheme has a fixed key size,
+    so each component key starts at a fixed offset in *key_data*.
+    A scheme with variable-size keys would need its key types to define how *key_data* is split, for example with length prefixes.
 
 [^explicit-hash-type]: **Why does every signature for a defined key type end in an explicit hash type byte?**\
     With an explicit byte,
