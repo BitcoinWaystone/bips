@@ -48,9 +48,9 @@ Its witness version is 2, and its witness program contains the root of a script 
 The script tree contains one or multiple leaf scripts using the newly defined leaf version, [Wayscript][BIP-Wayscript].
 At spending time, the spender chooses any one of the leaves, proves its presence in the tree, and fulfills the contained spending conditions.[^script-tree]
 
-The P2MR construction, as previously proposed by [BIP360][], is identical to Taproot (see [BIP341][]), except that it omits the key path spending option:[^no-key-path]
-instead of constructing the witness program by tweaking an internal key with the Merkle root of the script tree,
-the internal key is omitted and the Merkle root of the script tree is directly used as the witness program.[^witness-program]
+The P2MR construction is identical to Taproot (see [BIP341][]), except that it has no key path:[^no-key-path]
+the witness program is the Merkle root of the script tree itself, rather than an internal key tweaked with it.[^witness-program]
+The P2MR construction was previously described in [BIP360 v0.8.0][BIP360].
 
 Waystone builds on several companion proposals:
 [BIP363][] describes SHRINCS, a hash-based post-quantum signature scheme deriving from SLH-DSA,
